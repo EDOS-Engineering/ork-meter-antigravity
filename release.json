@@ -1,32 +1,32 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "base": "https://orkmeter.com/releases/antigravity/",
-  "commit": "3bbe0d41be0c7d72ee62cb6e15e438809b9c29a2",
+  "commit": "b2b71794eb585ceb9a4d26e8e21552313f06e89d",
   "assets": {
     "darwin-amd64": {
       "file": "ork-meter-antigravity-runtime-darwin-amd64",
-      "sha256": "3403f98d9e5f55ea9a7e1fe89e7b4e3d1e9cf19d949d6555fd48fc359d70f9e0",
-      "size": 15805952
+      "sha256": "18a93fa815ed224041da36cdd0f73144f3775d5a47a1dd79b53043b8e81277a6",
+      "size": 15810048
     },
     "darwin-arm64": {
       "file": "ork-meter-antigravity-runtime-darwin-arm64",
-      "sha256": "522427acb3a285583eae345cd1edd6c811b36f4e09708edc98c8ab476dc911bb",
+      "sha256": "a4f540c5b88bce6c22f39e7faf0d583c832a9feb32d9bd4403537aa95fcc2865",
       "size": 14958242
     },
     "linux-amd64": {
       "file": "ork-meter-antigravity-runtime-linux-amd64",
-      "sha256": "5f42fc95820d64a9ccd4fc705060c4e33351e364858dc550ad3540eee8182c88",
-      "size": 16048288
+      "sha256": "24051c594ce6f98052b773c26ccb729a4f54439f85bca90e40271527a975d070",
+      "size": 16056480
     },
     "linux-arm64": {
       "file": "ork-meter-antigravity-runtime-linux-arm64",
-      "sha256": "a7e7ef33885a3b0ec1d7c5e705b421698e71b9ce25c20777b3a25a3042682441",
+      "sha256": "ac64317999a256df92888904b628e9c53a99273eb7600f097cf4ca7d57ec3f12",
       "size": 15138976
     },
     "windows-amd64": {
       "file": "ork-meter-antigravity-runtime-windows-amd64.exe",
-      "sha256": "9d3f1a5e5cbff3324493eb22ece4bb91cdabc96ee8704d2f52df8da0d450bd7c",
-      "size": 15866880
+      "sha256": "4eefe388fcf7f16d67d4fc9749bf48cca11a5ee81765aeacea92d1205593a7be",
+      "size": 15869440
     }
   }
 }
